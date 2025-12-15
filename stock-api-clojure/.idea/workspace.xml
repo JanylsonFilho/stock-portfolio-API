@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ef0eac1a-51f6-43d1-a305-906e3d1be911" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="35W644vxN2UUy7S1T3UDaHao96U" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Clojure Application.gerenciador-de-carteira.cli.executor": "Run",
+    "Clojure Application.gerenciador-de-carteira.core.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/janylson/gerenciador-de-carteira",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Clojure Application.gerenciador-de-carteira.cli">
+    <configuration default="true" type="Babashka" factoryName="BabashkaLocalRepl" activateToolWindowBeforeRun="false">
+      <setting name="displayName" value="" />
+      <setting name="bbPath" value="" />
+      <setting name="parameters" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <setting name="workingDir" value="" />
+      <setting name="focusEditor" value="false" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="REPL for gerenciador-de-carteira" type="ClojureREPL" factoryName="Local" activateToolWindowBeforeRun="false">
+      <option name="configVersion" value="1" />
+      <option name="displayName" value="REPL for gerenciador-de-carteira" />
+      <option name="execution" value="LEININGEN" />
+      <module name="gerenciador-de-carteira" />
+      <option name="options" />
+      <option name="profiles" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="ClojureREPL" factoryName="Local" activateToolWindowBeforeRun="false">
+      <option name="configVersion" value="1" />
+      <option name="options" />
+      <option name="profiles" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="ClojureREPL" factoryName="Remote" activateToolWindowBeforeRun="false">
+      <setting name="displayName" value="" />
+      <setting name="host" value="" />
+      <setting name="port" value="0" />
+      <setting name="replType" value="SOCKET" />
+      <setting name="configType" value="SPECIFY" />
+      <setting name="replPortFileType" value="STANDARD" />
+      <setting name="customPortFile" value="" />
+      <setting name="fixLineNumbers" value="false" />
+      <setting name="useHeartbeat" value="true" />
+      <setting name="focusEditor" value="false" />
+      <setting name="urlFile" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="gerenciador-de-carteira.cli" type="ClojureScriptRunConfiguration" factoryName="Clojure Script" temporary="true">
+      <option name="configVersion" value="1" />
+      <option name="execution" value="LEININGEN" />
+      <module name="gerenciador-de-carteira" />
+      <option name="namespace" value="gerenciador-de-carteira.cli" />
+      <option name="options" />
+      <option name="profiles" />
+      <option name="type" value="NAMESPACE" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="gerenciador-de-carteira.core" type="ClojureScriptRunConfiguration" factoryName="Clojure Script" temporary="true">
+      <option name="configVersion" value="1" />
+      <option name="execution" value="LEININGEN" />
+      <module name="gerenciador-de-carteira" />
+      <option name="namespace" value="gerenciador-de-carteira.core" />
+      <option name="options" />
+      <option name="profiles" />
+      <option name="type" value="NAMESPACE" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Clojure Application.gerenciador-de-carteira.cli" />
+        <item itemvalue="Clojure Application.gerenciador-de-carteira.core" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-cffe25b9f5b3-intellij.indexing.shared.core-IU-253.28294.334" />
+        <option value="bundled-js-predefined-d6986cc7102b-c7e53b3be11b-JavaScript-IU-253.28294.334" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ef0eac1a-51f6-43d1-a305-906e3d1be911" name="Changes" comment="" />
+      <created>1763213287192</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763213287192</updated>
+      <workItem from="1763213288466" duration="2173000" />
+      <workItem from="1763241606997" duration="88000" />
+      <workItem from="1763242049224" duration="21546000" />
+      <workItem from="1763463897375" duration="2506000" />
+      <workItem from="1763645918238" duration="4137000" />
+      <workItem from="1763850916904" duration="68000" />
+      <workItem from="1763850997753" duration="1123000" />
+      <workItem from="1763855984825" duration="8768000" />
+      <workItem from="1764067500439" duration="2129000" />
+      <workItem from="1764184641268" duration="3358000" />
+      <workItem from="1764191187351" duration="2302000" />
+      <workItem from="1764201847439" duration="306000" />
+      <workItem from="1764202184242" duration="4576000" />
+      <workItem from="1764269025449" duration="8000" />
+      <workItem from="1764955531180" duration="1913000" />
+      <workItem from="1764969375275" duration="307000" />
+      <workItem from="1764975393200" duration="59000" />
+      <workItem from="1764976895969" duration="210000" />
+      <workItem from="1764977339631" duration="13000" />
+      <workItem from="1765057190058" duration="7421000" />
+      <workItem from="1765211679384" duration="18709000" />
+      <workItem from="1765237920796" duration="3769000" />
+      <workItem from="1765243752749" duration="16815000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
